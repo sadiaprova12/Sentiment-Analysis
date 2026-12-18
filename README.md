@@ -181,11 +181,7 @@ Through this project, I explored:
 
 ## Author
 
-**Your Name**
-
-- GitHub: [Your GitHub Profile](https://github.com/YOUR-USERNAME)
-- Kaggle: [Your Kaggle Profile](https://www.kaggle.com/siddikaprova)
+Sadia Siddika Prova
 
 ---
 
-*This README describes the project workflow at a high level. Update the model names, preprocessing steps, notebook filename, and evaluation results to match the final executed notebook before publishing.*
