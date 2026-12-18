@@ -107,7 +107,7 @@ imdb-sentiment-analysis/
 │
 ├── README.md
 ├── sentiment_analysis.ipynb
-├── IMDB Dataset.csv          # Keep out of Git if the file is large
+├── IMDB Dataset.csv          
 └── requirements.txt
 ```
 
